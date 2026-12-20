@@ -1,0 +1,51 @@
+{
+    "ground_truth": {
+        "fm": "Py",
+        "hm": "W",
+        "fm_grosor_m": 1e-08,
+        "hm_grosor_m": 3e-09,
+        "potencia_dbm": 10.0,
+        "M_s_A_per_m": 800000.0,
+        "M_eff_A_per_m": 750000.0,
+        "alpha": 0.0115,
+        "theta_SHE": -0.14,
+        "dH0_T": 0.0015,
+        "g_factor": 2.1,
+        "freq_range_GHz": [
+            6.0,
+            16.0,
+            0.5
+        ],
+        "field_range_T": [
+            -0.25,
+            0.25
+        ],
+        "seed": 44,
+        "estructura": "Py10W3",
+        "sample_name": "Demo. Py10W3-10dBm",
+        "etiqueta": "Py(10.0)/W(3) - 10.00 dBm (Sintética)"
+    },
+    "global_anomalies": [],
+    "injected_anomalies": {
+        "8.5 GHz": {
+            "file": "Vstfmr_vs_H_8500000000_.csv",
+            "frequency_hz": 8500000000.0,
+            "freq_key": "8.5e9",
+            "anomalies": [
+                "lock_in_inversion"
+            ],
+            "expected_Hr_mT": 81.661,
+            "expected_dH_mT": 4.826
+        },
+        "16 GHz": {
+            "file": "Vstfmr_vs_H_16000000000_.csv",
+            "frequency_hz": 16000000000.0,
+            "freq_key": "16e9",
+            "anomalies": [
+                "incomplete_peak"
+            ],
+            "expected_Hr_mT": 248.76,
+            "expected_dH_mT": 7.76
+        }
+    }
+}

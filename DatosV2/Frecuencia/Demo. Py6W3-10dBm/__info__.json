@@ -1,0 +1,27 @@
+{
+    "etiqueta": "Py(6.0)/W(3) - 10.00 dBm (Sintética)",
+    "estructura": "Py6W3",
+    "fm": "Py",
+    "hm": "W",
+    "fm_grosor": 6e-09,
+    "hm_grosor": 3e-09,
+    "potencia_dbm": 10.0,
+    "parametros": {
+        "barra": "A",
+        "resistencia": 250,
+        "angulo": 45,
+        "mod_freq_hz": 1000
+    },
+    "excluded_frequencies": {},
+    "v_inverted": [
+        "10.5e9",
+        "14.5e9"
+    ],
+    "broken": {
+        "15e9": "El pico de resonancia no está completo (fuera del rango ±250 mT)",
+        "15.5e9": "El pico de resonancia no está completo (fuera del rango ±250 mT)",
+        "16e9": "El pico de resonancia no está completo (fuera del rango ±250 mT)"
+    },
+    "h_inverted": false,
+    "review_done": true
+}

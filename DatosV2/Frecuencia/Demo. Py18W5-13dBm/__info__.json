@@ -1,0 +1,28 @@
+{
+    "etiqueta": "Py(18.0)/W(5) - 13.00 dBm (Sintética)",
+    "estructura": "Py18W5",
+    "fm": "Py",
+    "hm": "W",
+    "fm_grosor": 1.8e-08,
+    "hm_grosor": 5e-09,
+    "potencia_dbm": 13.0,
+    "parametros": {
+        "barra": "A",
+        "resistencia": 250,
+        "angulo": 45,
+        "mod_freq_hz": 1000
+    },
+    "excluded_frequencies": {
+        "13.5e9": "Señal saturada / distorsionada en el pico"
+    },
+    "v_inverted": [
+        "9.5e9",
+        "13e9",
+        "13.5e9"
+    ],
+    "broken": {
+        "14.5e9": "Sin señal útil (puro ruido)"
+    },
+    "h_inverted": false,
+    "review_done": true
+}

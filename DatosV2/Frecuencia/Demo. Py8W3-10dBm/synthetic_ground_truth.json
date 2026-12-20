@@ -1,0 +1,112 @@
+{
+    "ground_truth": {
+        "fm": "Py",
+        "hm": "W",
+        "fm_grosor_m": 8e-09,
+        "hm_grosor_m": 3e-09,
+        "potencia_dbm": 10.0,
+        "M_s_A_per_m": 760000.0,
+        "M_eff_A_per_m": 710000.0,
+        "alpha": 0.0135,
+        "theta_SHE": -0.145,
+        "dH0_T": 0.0016,
+        "g_factor": 2.1,
+        "freq_range_GHz": [
+            6.0,
+            16.0,
+            0.5
+        ],
+        "field_range_T": [
+            -0.25,
+            0.25
+        ],
+        "seed": 43,
+        "estructura": "Py8W3",
+        "sample_name": "Demo. Py8W3-10dBm",
+        "etiqueta": "Py(8.0)/W(3) - 10.00 dBm (Sintética)"
+    },
+    "global_anomalies": [],
+    "injected_anomalies": {
+        "6 GHz": {
+            "file": "Vstfmr_vs_H_6000000000_.csv",
+            "frequency_hz": 6000000000.0,
+            "freq_key": "6e9",
+            "anomalies": [
+                "saturated",
+                "noise_only"
+            ],
+            "expected_Hr_mT": 44.488,
+            "expected_dH_mT": 4.356
+        },
+        "8.5 GHz": {
+            "file": "Vstfmr_vs_H_8500000000_.csv",
+            "frequency_hz": 8500000000.0,
+            "freq_key": "8.5e9",
+            "anomalies": [
+                "lock_in_inversion"
+            ],
+            "expected_Hr_mT": 85.536,
+            "expected_dH_mT": 5.504
+        },
+        "10 GHz": {
+            "file": "Vstfmr_vs_H_10000000000_.csv",
+            "frequency_hz": 10000000000.0,
+            "freq_key": "10e9",
+            "anomalies": [
+                "saturated"
+            ],
+            "expected_Hr_mT": 114.933,
+            "expected_dH_mT": 6.193
+        },
+        "11 GHz": {
+            "file": "Vstfmr_vs_H_11000000000_.csv",
+            "frequency_hz": 11000000000.0,
+            "freq_key": "11e9",
+            "anomalies": [
+                "noise_only"
+            ],
+            "expected_Hr_mT": 136.194,
+            "expected_dH_mT": 6.652
+        },
+        "13.5 GHz": {
+            "file": "Vstfmr_vs_H_13500000000_.csv",
+            "frequency_hz": 13500000000.0,
+            "freq_key": "13.5e9",
+            "anomalies": [
+                "lock_in_inversion"
+            ],
+            "expected_Hr_mT": 194.186,
+            "expected_dH_mT": 7.801
+        },
+        "15 GHz": {
+            "file": "Vstfmr_vs_H_15000000000_.csv",
+            "frequency_hz": 15000000000.0,
+            "freq_key": "15e9",
+            "anomalies": [
+                "lock_in_inversion"
+            ],
+            "expected_Hr_mT": 231.728,
+            "expected_dH_mT": 8.49
+        },
+        "15.5 GHz": {
+            "file": "Vstfmr_vs_H_15500000000_.csv",
+            "frequency_hz": 15500000000.0,
+            "freq_key": "15.5e9",
+            "anomalies": [
+                "incomplete_peak"
+            ],
+            "expected_Hr_mT": 244.626,
+            "expected_dH_mT": 8.719
+        },
+        "16 GHz": {
+            "file": "Vstfmr_vs_H_16000000000_.csv",
+            "frequency_hz": 16000000000.0,
+            "freq_key": "16e9",
+            "anomalies": [
+                "incomplete_peak"
+            ],
+            "expected_Hr_mT": 257.7,
+            "expected_dH_mT": 8.949
+        }
+    }
+}

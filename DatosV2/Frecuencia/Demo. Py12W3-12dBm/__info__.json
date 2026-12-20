@@ -1,0 +1,28 @@
+{
+    "etiqueta": "Py(12.0)/W(3) - 12.00 dBm (Sintética)",
+    "estructura": "Py12W3",
+    "fm": "Py",
+    "hm": "W",
+    "fm_grosor": 1.2e-08,
+    "hm_grosor": 3e-09,
+    "potencia_dbm": 12.0,
+    "parametros": {
+        "barra": "A",
+        "resistencia": 250,
+        "angulo": 135,
+        "mod_freq_hz": 1000
+    },
+    "excluded_frequencies": {
+        "12e9": "Señal saturada / distorsionada en el pico"
+    },
+    "v_inverted": [
+        "13.5e9"
+    ],
+    "broken": {
+        "9e9": "Sin señal útil (puro ruido) y saturada",
+        "9.5e9": "Sin señal útil (puro ruido)",
+        "16e9": "El pico de resonancia no está completo (fuera del rango ±250 mT)"
+    },
+    "h_inverted": true,
+    "review_done": true
+}

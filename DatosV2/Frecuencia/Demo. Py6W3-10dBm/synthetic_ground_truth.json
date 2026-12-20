@@ -1,0 +1,81 @@
+{
+    "ground_truth": {
+        "fm": "Py",
+        "hm": "W",
+        "fm_grosor_m": 6e-09,
+        "hm_grosor_m": 3e-09,
+        "potencia_dbm": 10.0,
+        "M_s_A_per_m": 720000.0,
+        "M_eff_A_per_m": 660000.0,
+        "alpha": 0.016,
+        "theta_SHE": -0.15,
+        "dH0_T": 0.0018,
+        "g_factor": 2.1,
+        "freq_range_GHz": [
+            6.0,
+            16.0,
+            0.5
+        ],
+        "field_range_T": [
+            -0.25,
+            0.25
+        ],
+        "seed": 42,
+        "estructura": "Py6W3",
+        "sample_name": "Demo. Py6W3-10dBm",
+        "etiqueta": "Py(6.0)/W(3) - 10.00 dBm (Sintética)"
+    },
+    "global_anomalies": [],
+    "injected_anomalies": {
+        "10.5 GHz": {
+            "file": "Vstfmr_vs_H_10500000000_.csv",
+            "frequency_hz": 10500000000.0,
+            "freq_key": "10.5e9",
+            "anomalies": [
+                "lock_in_inversion"
+            ],
+            "expected_Hr_mT": 132.656,
+            "expected_dH_mT": 7.516
+        },
+        "14.5 GHz": {
+            "file": "Vstfmr_vs_H_14500000000_.csv",
+            "frequency_hz": 14500000000.0,
+            "freq_key": "14.5e9",
+            "anomalies": [
+                "lock_in_inversion"
+            ],
+            "expected_Hr_mT": 229.78,
+            "expected_dH_mT": 9.693
+        },
+        "15 GHz": {
+            "file": "Vstfmr_vs_H_15000000000_.csv",
+            "frequency_hz": 15000000000.0,
+            "freq_key": "15e9",
+            "anomalies": [
+                "incomplete_peak"
+            ],
+            "expected_Hr_mT": 242.893,
+            "expected_dH_mT": 9.965
+        },
+        "15.5 GHz": {
+            "file": "Vstfmr_vs_H_15500000000_.csv",
+            "frequency_hz": 15500000000.0,
+            "freq_key": "15.5e9",
+            "anomalies": [
+                "incomplete_peak"
+            ],
+            "expected_Hr_mT": 256.181,
+            "expected_dH_mT": 10.238
+        },
+        "16 GHz": {
+            "file": "Vstfmr_vs_H_16000000000_.csv",
+            "frequency_hz": 16000000000.0,
+            "freq_key": "16e9",
+            "anomalies": [
+                "incomplete_peak"
+            ],
+            "expected_Hr_mT": 269.634,
+            "expected_dH_mT": 10.51
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "etiqueta": "Py(15.0)/W(4) - 12.00 dBm (Sintética)",
+    "estructura": "Py15W4",
+    "fm": "Py",
+    "hm": "W",
+    "fm_grosor": 1.5e-08,
+    "hm_grosor": 4e-09,
+    "potencia_dbm": 12.0,
+    "parametros": {
+        "barra": "A",
+        "resistencia": 250,
+        "angulo": 45,
+        "mod_freq_hz": 1000
+    },
+    "excluded_frequencies": {
+        "8e9": "Señal saturada / distorsionada en el pico",
+        "9.5e9": "Señal saturada / distorsionada en el pico",
+        "10.5e9": "Señal saturada / distorsionada en el pico"
+    },
+    "v_inverted": [
+        "12e9"
+    ],
+    "broken": {},
+    "h_inverted": false,
+    "review_done": true
+}
