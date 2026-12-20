@@ -73,8 +73,9 @@ El script [`DatosV2/Frecuencia/data_generator.py`](DatosV2/Frecuencia/data_gener
 ### 3. Curva normal vs. errores simulados de laboratorio
 ![Anomalías sintéticas](assets/03_synthetic_anomalies.png)
 
-### 4. Impacto de la limpieza: antes vs. después
+### 4. Impacto de la limpieza: antes vs. después (señales crudas y parámetros)
 ![Antes y después de la limpieza](assets/04_before_after_cleaning.png)
+![Parámetros Vs, Va, Hr y dH antes y después](assets/05_before_after_params.png)
 
 ---
 
